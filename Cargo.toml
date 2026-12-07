@@ -1,0 +1,22 @@
+[package]
+name = "buku_bahasa_inggris"
+version = "1.0.0"
+edition = "2021"
+
+[lib]
+name = "buku_bahasa_inggris"
+path = "src/lib.rs"
+
+[[bin]]
+name = "index"
+path = "api/index.rs"
+
+[[bin]]
+name = "local"
+path = "src/main.rs"
+
+[dependencies]
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+tokio = { version = "1.37", features = ["macros", "rt-multi-thread"] }
+vercel_runtime = "1.1"
